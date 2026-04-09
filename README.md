@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Arnab Das 👋
 
-<!--
-**Arnabdas200306/Arnabdas200306** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Student  
+💻 Passionate about Web Development & AI  
+🚀 Projects built using Python, Flask, HTML, CSS  
 
-Here are some ideas to get you started:
+## 🔥 My Projects
+- arnabdas-OCR Web Application  
+- arnabdas-password-strength-checker
+- arnabdas-weather-app  
+- arnabdas-expense-tracker  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Contact
+- Email: arnabdas20030806@gmail.com
+  
